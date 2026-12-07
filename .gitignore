@@ -1,0 +1,20 @@
+# Compilados e objetos
+build/
+*.o
+*.out
+programa
+
+# Datasets e arquivos binários/saída (proibido enviar no GitHub/Classroom)
+*.csv
+*.bin
+medquad.txt
+medquadDesc.txt
+saida.txt
+
+# IDEs e sistemas operacionais
+.vscode/
+.idea/
+*.cbp
+*.layout
+.DS_Store
+Thumbs.db
