@@ -8,15 +8,13 @@
 namespace dataset {
 
 struct Record {
-    std::string question_type;
-    std::string question;
-    std::string answer;
+    std::vector<std::string> fields;
 };
 
-// Verifica se os arquivos binários pré-processados existem; caso contrário, gera-os a partir do CSV.
+// Verifica se o arquivo binário pré-processado existe; caso contrário, gera-o a partir do CSV.
 bool ensure_preprocessed(const std::string& data_dir);
 
-// Recupera N registros aleatórios a partir dos arquivos na pasta especificada.
+// Recupera N registros aleatórios do arquivo binário pré-processado.
 std::vector<Record> load_random_records(const std::string& data_dir, std::size_t n);
 
 // Concatena as representações textuais dos registros em uma única string.
