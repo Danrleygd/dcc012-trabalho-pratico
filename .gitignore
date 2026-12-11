@@ -2,7 +2,9 @@
 build/
 *.o
 *.out
+*.exe
 programa
+test_suite
 
 # Datasets e arquivos binários/saída (proibido enviar no GitHub/Classroom)
 *.csv
