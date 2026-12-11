@@ -37,6 +37,12 @@ Na raiz do projeto, execute:
 make
 ```
 
+Para executar a suíte de testes unitários:
+
+```bash
+make test
+```
+
 Para limpar os arquivos compilados:
 
 ```bash
